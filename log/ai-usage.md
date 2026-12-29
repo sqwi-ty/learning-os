@@ -57,3 +57,6 @@
 | `IEEE 754` | [[ieee-754]] |
 | `Logisim` | [[logisim-tool]] |
 | `Кибернетика - карта темы` | [[cybernetics-topic-map]] |
+| Date | Work | Purpose | Tool/model | Human contribution and verification | Disclosure needed? |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-29 | [[2026-12-29-semester-1-review-query]] | [semester-1-review-2026-12-29] Ревью базы, журнал обучения, уточнение прав, справочные источники IEEE 754 | ChatGPT (точная версия не зафиксирована) | Студент подтвердил, что фотографии — личные конспекты за первый семестр. Содержание и ответы After самостоятельно ещё не проверены. | Да, по правилам курса |

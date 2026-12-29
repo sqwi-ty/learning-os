@@ -5,7 +5,7 @@ created: 2026-12-29
 status: needs-review
 updated: 2026-12-29
 tags: ["кибернетика"]
-sources: ["[[2026-11-09-lecture-07-source]]"]
+sources: ["[[2026-11-09-lecture-07-source]]", "[[oracle-ieee-arithmetic-source]]", "[[nvidia-binary16-source]]"]
 aliases: ["07 - Знаковые числа, сдвиги и числа с плавающей точкой"]
 ---
 # Лекция 7 — Знаковые числа, сдвиги и числа с плавающей точкой
@@ -135,6 +135,10 @@ $$\frac13=0{,}333\ldots_{10}=0{,}4_{12}$$
 - [x] Связать исходный материал и добавить запись ingest
 
 ## Sources
+
+- [[oracle-ieee-arithmetic-source]] — проверка binary32, binary64 и смещения 127.
+- [[nvidia-binary16-source]] — проверка распределения полей binary16.
+
 
 - [[2026-11-09-lecture-07-source|Лекция 07 - Кибернетика - источник]]
 
